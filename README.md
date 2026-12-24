@@ -11,7 +11,7 @@
 
 ## Sobre mim
 
-Sou **Geovane**, desenvolvedor FullStack com proficiência em back-end e esperiência em **arquitetura limpa, microsserviços e performance**. Tenho vivência em projetos reais de alta complexidade, envolvendo **filas assíncronas, gateways de pagamento e arquitetura orientada a eventos**.
+Sou **Geovane**, desenvolvedor FullStack com proficiência em back-end e experiência em **arquitetura limpa, microsserviços e performance**. Tenho vivência em projetos reais de alta complexidade, envolvendo **filas assíncronas, gateways de pagamento e arquitetura orientada a eventos**.
 
 Gosto de transformar problemas complexos em sistemas bem estruturados, testáveis e que escalam.
 
