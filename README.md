@@ -18,7 +18,7 @@ Gosto de transformar problemas complexos em sistemas bem estruturados, testávei
 ```ts
 const geovane = {
   foco: "Full-stack & arquitetura de software",
-  backend: ["Node.js", "NestJS", "Laravel","Php", "Java", "Spring"],
+  backend: ["NodeJS", "NestJS", "Java", "Spring"],
   frontend: ["React", "Vue", "TypeScript"],
   dados: ["PostgreSQL", "MongoDB", "Redis", "RabbitMQ"],
   padroes: ["DDD", "Clean Architecture", "CQRS", "SOLID"],
